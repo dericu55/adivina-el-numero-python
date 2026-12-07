@@ -21,3 +21,9 @@ con pistas de "mayor" o "menor". Proyecto de Lógica de Programación.
 ## Referencias
 - Documentación oficial de Python: https://docs.python.org/es/3/
 - Módulo random: https://docs.python.org/es/3/library/random.html
+
+## Diagramas de flujo
+![Menú principal](docs/diagramas/01_menu_principal.png)
+![Elegir dificultad](docs/diagramas/02_elegir_dificultad.png)
+![Pedir número](docs/diagramas/03_pedir_numero.png)
+![Partida](docs/diagramas/04_jugar_partida.png)
